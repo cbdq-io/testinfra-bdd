@@ -5,6 +5,20 @@
 
 ### Other
 
+* Build(deps): bump semver from 2.12.0 to 3.1.3 in /tests/resources/sut. [dependabot[bot]]
+
+  Bumps [semver](https://github.com/python-semver/python-semver) from 2.12.0 to 3.1.3.
+  - [Release notes](https://github.com/python-semver/python-semver/releases)
+  - [Changelog](https://github.com/python-semver/python-semver/blob/master/CHANGELOG.rst)
+  - [Commits](https://github.com/python-semver/python-semver/compare/2.12.0...3.1.3)
+
+  ---
+  updated-dependencies:
+  - dependency-name: semver
+    dependency-version: 3.1.3
+    dependency-type: direct:production
+  ...
+
 * Build(deps): bump pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3. [dependabot[bot]]
 
   Bumps [pypa/gh-action-pypi-publish](https://github.com/pypa/gh-action-pypi-publish) from 1.14.2 to 1.14.3.
